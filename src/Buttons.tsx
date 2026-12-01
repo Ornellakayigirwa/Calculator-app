@@ -2,7 +2,7 @@
 type label = {
     label: string
     className?: string
-    onClick: () => void
+    onClick?: () => void
 }
 
 export default function Buttons({label, className, onClick}: label){
